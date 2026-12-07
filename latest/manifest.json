@@ -1,7 +1,7 @@
 {
-  "version": 12,
-  "commit": "643c6c8ca5a4b1a81fe018cf4187d5409426591a",
-  "date": "2026-12-07T06:58:52Z",
+  "version": 14,
+  "commit": "66251edd68a46e347deb003b449a527427b99fd4",
+  "date": "2026-12-07T17:01:07Z",
   "modules": {
     "body": "droid_body.bin",
     "head": "droid_head.bin",
